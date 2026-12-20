@@ -19,3 +19,5 @@ $\color{#7a2a6e}{\textsf{acc for my fnaf skins 𓈒 ☾}}$
 
 <img align="center" width="104" alt="image_2026-12-19_192119299__fliter--cherry-icecream__channel--red__mode--normal" src="https://github.com/user-attachments/assets/8a8970f8-d9e5-4070-a66b-f8f0bd5f9887" />
 <img align="center" width="104" alt="image_2026-12-19_192119299__fliter--cherry-icecream__channel--red__mode--normal" src="https://github.com/user-attachments/assets/e49527a3-59c4-47c4-9dba-547b451f58eb" />
+<img align="center" width="104" alt="image_2026-12-19_192119299__fliter--cherry-icecream__channel--red__mode--normal" src="https://github.com/user-attachments/assets/66f9b4ef-6861-48b3-abed-2f1b79948ae4" />
+
