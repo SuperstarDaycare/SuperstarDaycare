@@ -7,7 +7,7 @@ $\color{#fed76d}{\textsf{sun ◞ }}$ $\color{#99679e}{\textsf{moon ◞ }
   
 $\color{#fed76d}{\textsf{they 𓏻 them  ⋮  16}}$
 
-$\color{#f19654}{\textsf{sun x moon dni  ⨾  tsams dni}}$
+$\color{#f19654}{\textsf{sun x moon dni  ⨾  tsams iwvec}}$
 
 $\color{#99679e}{\textsf{heavy cudcomf ⏖ don't be shy to cuddle with us 𓈒 ㅤ♡}}$
 
