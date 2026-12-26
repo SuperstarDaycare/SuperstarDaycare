@@ -5,7 +5,7 @@
   
 $\color{#fed76d}{\textsf{sun ◞ }}$ $\color{#99679e}{\textsf{moon ◞ }}$ $\color{#cfbd42}{\textsf{kris 𓈒}}$ 
   
-$\color{#fed76d}{\textsf{they 𓏻 them ⋮ 16}}$
+$\color{#fed76d}{\textsf{they 𓏻 them  ⋮  16}}$
 
 $\color{#f19654}{\textsf{sun x moon dni  ⨾  tsams dni}}$
 
